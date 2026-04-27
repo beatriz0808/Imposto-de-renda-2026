@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Imposto de Renda Digital Brasil</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;700&family=DM+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="./CSS/style.css">
+  <script src="./Java/script.js"></script>
+</head>
+
+<body>
+
+  <header>
+    <div class="cabeçalho">
+      <img src="./IMG/sesi-senai.png" alt="Logo" class="sesi">
+      <div>
+        <h1>Imposto de Renda Digital Brasil</h1>
+        <p>Calculadora de IRRF</p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <div class="card">
+      <p class="titulo">RENDIMENTO</p>
+      <div class="campo">
+        <label for="salario">Salário bruto mensal (R$)</label>
+        <input type="number" id="salario" min="0" step="0.01">
+      </div>
+    </div>
+
+    <div class="card">
+      <p class="titulo">DEDUÇÕES</p>
+      <div class="campo">
+        <label for="ndep">Número de dependentes</label>
+        <input type="number" id="ndep" min="0">
+        <small>Dedução de R$ 189,59 por dependente por mês (Lei 9.250/95).</small>
+      </div>
+      <div class="campo">
+        <label for="pensao">Pensão alimentícia judicial (R$)</label>
+        <input type="number" id="pensao" min="0" step="0.01">
+        <small>Dedução integral do valor pago por decisão judicial ou acordo homologado.</small>
+      </div>
+    </div>
+
+
+
+
+    <div class="card">
+      <p class="card-titulo">Tabela progressiva do IRRF 2026</p>
+      <div class="tabela">
+        <table>
+          <br>
+
+          <thead>
+            <tr>
+              <th>Base de cálculo mensal</th>
+              <th>Alíquota</th>
+              <th>Parcela a deduzir</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>Até R$ 2.428,80</td>
+              <td>Isento</td>
+              <td>—</td>
+            </tr>
+            <tr>
+              <td>De R$ 2.428,81 a R$ 2.826,65</td>
+              <td>7,5%</td>
+              <td>R$ 182,16</td>
+            </tr>
+            <tr>
+              <td>De R$ 2.826,66 a R$ 3.751,05</td>
+              <td>15%</td>
+              <td>R$ 394,16</td>
+            </tr>
+            <tr>
+              <td>De R$ 3.751,06 a R$ 4.664,68</td>
+              <td>22,5%</td>
+              <td>R$ 675,49</td>
+            </tr>
+            <tr>
+              <td>Acima de R$ 4.664,68</td>
+              <td>27,5%</td>
+              <td>R$ 908,73</td>
+            </tr>
+          </tbody>
+
+        </table>
+      </div>
+    </div>
+
+  </main>
+
+  <footer>
+    <img src="./IMG/logo.png" alt="logo" class="logo">
+    <div class="equipe">
+      <div class="membro">
+        <span class="nome">Bianca Benfica dos Reis</span>
+        <span class="cargo">Cargo / Especialidade</span>
+      </div>
+      <div class="membro">
+        <span class="nome">Beatriz da Silva Almeida</span>
+        <span class="cargo">Cargo / Especialidade</span>
+      </div>
+      <div class="membro">
+        <span class="nome">Isabela Fernandes Barranco Segobia</span>
+        <span class="cargo">Cargo / Especialidade</span>
+      </div>
+      <div class="membro">
+        <span class="nome">Isabela Maria Veiga Moreira</span>
+        <span class="cargo">Cargo / Especialidade</span>
+      </div>
+    </div>
+    <p class="direitos">© 2026 Imposto de Renda Digital Brasil — Trabalho de Matemática · Todos os direitos reservados
+    </p>
+    <p class="direitos">
+      Professores - Anderson e Valter
+    </p>
+  </footer>
+
+  
+
+</body>
+
+</html>
